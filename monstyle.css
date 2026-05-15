@@ -1,0 +1,273 @@
+header{
+    background-color: #ffffff;
+    margin: 35px;
+}
+nav ul {
+    list-style-type: none;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    gap : 40px;
+    margin-right: 10px;
+}
+nav ul li a {
+    color: rgb(180, 179, 179);
+    font-weight: bold;
+    padding: 10px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+nav ul li a:hover {
+    background-color: rgb(34, 34, 34);
+    color: #d5c3a0;
+}
+#nom_boite {
+    font-weight: bolder;
+    color: #e5989b;
+    font-size: 20px;
+}
+.banner {
+    position: relative;
+    background-image: url("images/12.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 620px;
+    zoom: 110%;
+}
+@font-face {
+    font-family: "Ma police";
+    src: url("polices/DancingScript-Regular.ttf") format("truetype");
+}
+#slogant1, #slogant2 {
+    font-family: "Ma police";
+    font-size: 25px;
+    background-color: rgb(34, 34, 34);
+    color: #d5c3a0;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    padding: 20px;
+    border-radius: 10px;    
+    transform: translateX(-50%);
+    left: 60%;
+}
+#slogant1 {
+    top: 30%;
+}
+#slogant2 {
+    top: 45%;
+}
+.titre {
+    font-family: "Ma police";
+    font-size: 45px;
+    color: #d5c3a0;
+    text-align: center;
+    margin-top: 30px;
+}
+#history {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin: 0 20px;
+}
+article {
+    flex: 2;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto auto;
+    color: rgba(51,51,51,0.75);
+    font-size: 20px;
+    gap: 0 2rem;
+}
+#palmier {
+    grid-column: 2/3;
+    grid-row: 1/4;
+    margin-top: 20px;
+}
+article h3 {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+article p {
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+#signature {
+    grid-column: 1/2;
+    grid-row: 3/4;
+
+}
+aside {
+    text-align: center;
+    font-size: auto;
+    background-color: #d5c3a0;
+    color: #555b6e;
+    padding: 40px;
+}
+.boutton_transparent {
+    display: inline-block;
+    color: #ffffff;
+    background-color: transparent;
+    border-color: #ffffff;
+    border-width: 2px;
+    border-style: solid;
+    padding: 10px 20px;
+}
+#why-us {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap : 30px;
+}
+.service-card{
+    flex : 1;
+    text-align: center;
+    color: rgba(51,51,51,0.75);
+}
+.service-card h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.service-card p {
+    font-size: 15px;
+}
+.icones1, .icones2 {
+    width: 370px;
+    height: 370px;
+}
+#our-pack {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin : 0 50px;
+}
+.pack-card {
+    flex : 1;
+    text-align: center;
+    color: rgba(51,51,51,0.75);
+}
+.pack-card h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.icones2 {
+    border-radius: 30px;
+}
+#formulaire form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#formulaire form input, #formulaire form textarea {
+    background-color: rgba(0, 0, 0, 0.03);
+    color: #7a7a7a;
+    font-size: 15px;
+    text-transform: capitalize;
+    width: 50%;
+    height: 40px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+#formulaire form textarea {
+    height: 100px;
+    resize: none;
+}
+#formulaire form button {
+    background-color: rgb(34, 34, 34);
+    color: #d5c3a0;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 15px 25px;
+    border: 3px solid rgb(34, 34, 34);
+    cursor: pointer;
+    margin-top: 20px;
+}
+footer {
+    background-color: rgb(34, 34, 34);
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    margin-top: 20px;
+}
+#footer-left {
+    flex:2;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid gray;
+    margin: 0 50px;
+    transition: border-color 0.3s ease;
+}
+#footer-left:hover {
+    border-color: #d5c3a0;
+}
+#footer-left h2 {
+    font-size: 20px;
+    font-family: "Ma police";
+    color: #d5c3a0;
+}
+#footer-right {
+    flex:1;
+    font-size: 15px;
+    text-align: center;
+}
+#footer-right h2 {
+    font-size: 20px;
+    font-family: "Ma police";
+    color: #d5c3a0;
+}
+#footer-right a {
+    display: inline-block;
+    color: #ffffff;
+    background-color: transparent;
+    border-color: #ffffff;
+    border-width: 2px;
+    border-style: solid;
+    padding: 10px 20px;
+}
+#order form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#order form input {
+    background-color: rgba(0, 0, 0, 0.03);
+    color: #7a7a7a;
+    font-size: 15px;
+    text-transform: capitalize;
+    width: 50%;
+    height: 40px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+#pack-select {
+    background-color: rgba(0, 0, 0, 0.03);
+    color: #7a7a7a;
+    font-size: 15px;
+    text-transform: capitalize;
+    width: 50%;
+    height: 40px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+    margin-bottom: 20px;
+}
+#order form p {
+    color: #000000;
+    font-size: 20px;
+    text-align: left;
+}
+#order form button {
+    background-color: rgb(34, 34, 34);
+    color: #d5c3a0;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 50%;
+    padding: 15px 0px;
+    border: 3px solid rgb(34, 34, 34);
+    cursor: pointer;
+    margin-top: 20px;
+}
